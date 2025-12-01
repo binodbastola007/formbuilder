@@ -1,0 +1,50 @@
+[
+  {
+    "id": "akqCulfMWzp-EXX_yO2jf",
+    "type": "text",
+    "label": "Text input",
+    "required": false,
+    "options": []
+  },
+  {
+    "id": "HXpQT1Cnn5rSM-GsvyEyZ",
+    "type": "textarea",
+    "label": "textarea label",
+    "required": false,
+    "options": []
+  },
+  {
+    "id": "Msoj1aHmaSnK4uHNF6e0_",
+    "type": "page-break",
+    "label": "",
+    "required": false,
+    "options": []
+  },
+  {
+    "id": "oMtGoNEFeV3W17zwd8mlr",
+    "type": "radio",
+    "label": "radio label",
+    "required": false,
+    "options": [
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  {
+    "id": "VdeEIHDnLBgXANUFOhkGv",
+    "type": "checkbox",
+    "label": "checkbox label",
+    "required": false,
+    "options": [
+      "Option 1",
+      "Option 2"
+    ]
+  },
+  {
+    "id": "zMSB62dZ238-vfOROosco",
+    "type": "textarea",
+    "label": "textarea label",
+    "required": false,
+    "options": []
+  }
+]
